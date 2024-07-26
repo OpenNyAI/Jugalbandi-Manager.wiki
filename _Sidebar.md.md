@@ -1,6 +1,5 @@
 # JB Playbook
 
-* [Introduction](Introduction)
 * [Overview of Jugalbandi](Overview-of-Jugalbandi)
 * [Importance and Relevance](Importance-and-Relevance)
 * [Key Principles](Key-Principles)
