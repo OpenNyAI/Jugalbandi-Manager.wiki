@@ -4,7 +4,8 @@ Kafka: Manages message exchange between different parts of the system for real-t
 
 Postgres Database: Stores user data and conversation history for reliable data access.
 
-Bhashini Service: Handles language translation to support multilingual interactions. Or,
+Bhashini Service: Handles language translation to support multilingual interactions. 
+Or,
 Azure Speech: Converts spoken words to text and text to spoken words for voice interactions.
 
 _In the case of Whatsapp/Telegram bots:_
