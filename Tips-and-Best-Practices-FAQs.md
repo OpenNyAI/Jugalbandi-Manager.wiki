@@ -21,16 +21,7 @@ Structure the data: Use structured formats like CSV or Excel or JSONs/XMLl to st
 
 One example of this format is as follows: 
 
-<html>
-<body>
-<!--StartFragment--><b style="font-weight:normal;" id="docs-internal-guid-930ffe28-7fff-0b72-1a0c-fab1296ef95d"><ol style="margin-top:0;margin-bottom:0;padding-inline-start:48px;"><li dir="ltr" style="list-style-type:lower-alpha;font-size:11pt;font-family:Arial,sans-serif;color:#000000;background-color:transparent;font-weight:400;font-style:normal;font-variant:normal;text-decoration:none;vertical-align:baseline;white-space:pre;margin-left: 36pt;" aria-level="2"></li></ol><div dir="ltr" style="margin-left:0pt;" align="left">
-FAQ_ID | QUESTION V1 | QUESTION V2 | QUESTION V3 | ANSWERS | LAW NAME 1 | LAW NAME 2 | LAW NAME 3
--- | -- | -- | -- | -- | -- | -- | --
-
-
-</div></b><!--EndFragment-->
-</body>
-</html>
+![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/KB%20format.png)
 
 Create Cross-References:Link related documents or sections to each other through cross-references, similar to hyperlinks on a website, to guide users and AI models through related content.
 
