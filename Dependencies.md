@@ -7,6 +7,6 @@ Postgres Database: Stores user data and conversation history for reliable data a
 Bhashini Service: Handles language translation to support multilingual interactions. Or,
 Azure Speech: Converts spoken words to text and text to spoken words for voice interactions.
 
-_In the case of Whatsapp/Telegram bots_
+_In the case of Whatsapp/Telegram bots:_
 
 Whatsapp/Telegram API or API management services: Ensure the API host is correctly set up and accessible.
