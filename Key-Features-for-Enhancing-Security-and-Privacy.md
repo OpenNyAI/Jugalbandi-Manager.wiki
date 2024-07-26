@@ -15,7 +15,7 @@ When a user sends an audio message through the JB bot on WhatsApp, this message 
 
 **Profanity Filter:** If a user types a message containing offensive language, the profanity filter would detect and replace inappropriate words with asterisks or any other symbol, ensuring the conversation remains respectful and appropriate.
 
-**C. Controlled AI Model Access:**JB ensures that OpenAI models only access prompts and data provided by the organization implementing the JB framework, keeping sensitive information like WhatsApp or OS configurations secure.
+**C. Controlled AI Model Access:** JB ensures that OpenAI models only access prompts and data provided by the organization implementing the JB framework, keeping sensitive information like WhatsApp or OS configurations secure.
 When using JB to interact with an OpenAI model, the model only processes the user's questions and responses provided by the bot. It does not have access to the user's WhatsApp configuration or other underlying system details, preserving user confidentiality.
 
 **D. Strong Prompts and Prompt Engineering:** JB uses strong prompts and prompt engineering techniques to control the output of large language models (LLMs) like GPT, Phi, and Llama, mitigating the risk of providing harmful or inappropriate responses. The aim is to ensure that the AI-generated responses remain accurate, relevant, and safe for users. One of the reasons JB prefers integrated LLMs over open-source models is the enhanced ability to manage and steer the output effectively, reducing the chances of "hallucination" where the model might generate incorrect or inappropriate information.
