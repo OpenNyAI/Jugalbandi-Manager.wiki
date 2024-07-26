@@ -5,7 +5,7 @@
 * [Key Principles](Key-Principles)
 * [Demystifying Jugalbandi: What Jugalbandi isn’t?](Demystifying-Jugalbandi-What-Jugalbandi-isn’t)
 * [Objectives of this Wiki](Objectives-of-this-Wiki)
-* [Jugalbandi Playground](Jugalbandi-Playground)
+* Jugalbandi Playground
   * [Origin and Development](Origin-and-Development)
   * [Key Services](Key-Services)
   * [The Advantages of Jugalbandi](The-Advantages-of-Jugalbandi)
