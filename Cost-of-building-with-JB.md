@@ -2,7 +2,7 @@ Accessing the JB stack is and will remain free, through the project’s GitHub r
 
 The key considerations in budgeting for a conversational service is as follows: 
 
-**Estimating the usage and plan to scale **
+**Estimating the usage and plan to scale**
 The amount of people using the service, how often they use it and the complexity of their queries will determine the associated costs of the cloud infrastructure and services that will be required for solutions such as JB to operate
 For example, if 100 users send 30 messages each day, an estimated ₹656 per month would have to be budgeted for processing these messages using LLMs such as GPT-4o mini or 3.5. 
 
