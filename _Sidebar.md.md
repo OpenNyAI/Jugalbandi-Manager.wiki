@@ -10,7 +10,7 @@
   * [Key Services](Key-Services)
   * [The Advantages of Jugalbandi](The-Advantages-of-Jugalbandi)
   * [Key Features for Enhancing Security and Privacy](Key-Features-for-Enhancing-Security-and-Privacy)
-* [Building with Jugalbandi](Building-with-Jugalbandi)
+* Building with Jugalbandi
   * [Getting Started](Getting-Started)
   * [Local Development / Writing your own bot](Local-Development-Writing-your-own-bot)
   * [Dependencies](Dependencies)
