@@ -8,16 +8,14 @@ The Jugalbandi framework incorporates some core features  to ensure the security
 Regex patterns can be defined for various types of sensitive information, profanity etc. These patterns serve as templates for identifying specific sequences of characters that match the criteria for sensitive data or offensive language. When a user inputs a message, the JB system scans the text using the predefined Regex patterns. This allows the system to identify any parts of the message that match the patterns for sensitive data or profanity.
 Once a match is found, the system automatically redacts or removes the identified sensitive data or offensive language.The cleaned message, free from sensitive data and profanity, is then logged and processed by the JB system. 
 
-B. Encryption:
+**B. Encryption:**
 
 **Encryption of Sensitive Keys and Media:** JB encrypts sensitive keys, audio messages, and media messages, especially when migrating database instances to the cloud.
 When a user sends an audio message through the JB bot on WhatsApp, this message is encrypted before being stored or transmitted. Even if intercepted, the encrypted message remains unreadable without the decryption key, protecting the user's privacy.
 
 **Profanity Filter:** If a user types a message containing offensive language, the profanity filter would detect and replace inappropriate words with asterisks or any other symbol, ensuring the conversation remains respectful and appropriate.
 
-**C. Controlled AI Model Access:**
-
-**Restricted LLM Access:** JB ensures that OpenAI models only access prompts and data provided by the organization implementing the JB framework, keeping sensitive information like WhatsApp or OS configurations secure.
+**C. Controlled AI Model Access:**JB ensures that OpenAI models only access prompts and data provided by the organization implementing the JB framework, keeping sensitive information like WhatsApp or OS configurations secure.
 When using JB to interact with an OpenAI model, the model only processes the user's questions and responses provided by the bot. It does not have access to the user's WhatsApp configuration or other underlying system details, preserving user confidentiality.
 
 **D. Strong Prompts and Prompt Engineering:** JB uses strong prompts and prompt engineering techniques to control the output of large language models (LLMs) like GPT, Phi, and Llama, mitigating the risk of providing harmful or inappropriate responses. The aim is to ensure that the AI-generated responses remain accurate, relevant, and safe for users. One of the reasons JB prefers integrated LLMs over open-source models is the enhanced ability to manage and steer the output effectively, reducing the chances of "hallucination" where the model might generate incorrect or inappropriate information.
