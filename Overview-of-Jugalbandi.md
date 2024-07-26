@@ -1,0 +1,9 @@
+Jugalbandi (JB) is an open-source AI stack that can build highly sophisticated, multilingual dialogue systems that are capable of interacting with large knowledge bases. Any entrepreneur, working in any field, can leverage this stack to build their conversational service at scale. While chatbots have been the most popular use case of the stack, it isn’t the only type of application that can be built using JB. Developers can pick and choose the components of JB most suitable for them to build or improve their web apps, mobile apps, IVRS, etc. We will detail out these components in sections to follow. 
+
+[Jugalbandi (JB) Manager](https://github.com/OpenNyAI/Jugalbandi-Manager/tree/main) is a full AI-powered conversational and action bot-building framework that is platform agnostic and can serve multiple channels such as WhatsApp, Telegram, or custom web interfaces. Jugalbandi also supports the integration of any language model, including Bhashini, Azure, and Google. It is also LLM agnostic, providing integration options for both open source and proprietary models like GPT, Llama, Phi etc. 
+
+Jugalbandi is not a chatbot, but a framework that is agnostic of platform, LLM or hosting services.
+
+For those interested in using JB to build their services, JB manager makes it very easy for any organisation or entrepreneur to deploy their application to enable: 
+Simplifying access to knowledge - what started as an effort to simplify the language of the law, can now be used to summarise, categorise or explain any information in a language and format of the user’s choice. 
+Taking action - by plugging in with interoperable services, JB bots can facilitate the user to take action w.r.t KYC, signing up for government schemes, payments, e-signing, availing dispute resolution services, discovering & ordering through e-commerce platforms etc.
