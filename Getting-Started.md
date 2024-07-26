@@ -1,2 +1,2 @@
 The [quickstart guide](https://github.com/OpenNyAI/Jugalbandi-Manager/blob/main/docs/tutorials/quickstart.md) within the technical documentation of JB manager has a detailed step-by-step process for a developer to run their own instance, and begin building their services using JB. 
-![JB Deployment Timeline](https://drive.google.com/file/d/15jwSGM5StyrMGZf2jqoxPuUx_ubH5bxD/view?usp=sharing)
+![JB Deployment Timeline](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/Indicative-Deployment-Timeline.jpg)
