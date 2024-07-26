@@ -8,4 +8,5 @@ Bhashini Service: Handles language translation to support multilingual interacti
 Azure Speech: Converts spoken words to text and text to spoken words for voice interactions.
 
 _In the case of Whatsapp/Telegram bots_
+
 Whatsapp/Telegram API or API management services: Ensure the API host is correctly set up and accessible.
