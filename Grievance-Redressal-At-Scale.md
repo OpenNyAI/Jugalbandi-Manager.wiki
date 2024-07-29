@@ -59,6 +59,7 @@ GPT-4 and GPT-3.5 models for parsing existing grievance categories and generatin
 Cleaned dataset for storing grievance categories.
 Jugalbandi’s Retriever component for category selection.
 Third party APIs for submission of grievances to the relevant departments
+
 **Team**:
 Development team for bot implementation, including AI model integration and cloud migration
 Functional consultants for domain expertise in grievance management and workflow design.
