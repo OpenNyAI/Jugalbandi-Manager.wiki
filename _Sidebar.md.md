@@ -24,6 +24,7 @@
   * [Access to Housing for marginalised populations](Access-to-Housing-for-marginalised-populations)
   * [Environmental Justice / Climate Action](Environmental-Justice-Climate-Action)
   * [Outlawed](Outlawed)
+  * [Interoperable Legal Services through PULSE](JB-PULSE)
 * [Is JB Applicable to your use case?](Is-JB-Applicable-to-your-use-case)
   * [Example Use Cases](Example-Use-Cases)
 * [Possibilities and Future Directions](Possibilities-and-Future-Directions)
