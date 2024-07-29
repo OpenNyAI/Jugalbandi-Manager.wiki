@@ -21,7 +21,7 @@ Structure the data: Use structured formats like CSV or Excel or JSONs/XMLl to st
 
 One example of this format is as follows: 
 
-![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/KB%20format.png)
+![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/Playbook-Assets/KB%20format.png)
 
 Create Cross-References:Link related documents or sections to each other through cross-references, similar to hyperlinks on a website, to guide users and AI models through related content.
 
