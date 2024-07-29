@@ -1,5 +1,6 @@
 **Community members involved**
-NHRC, Karnataka High Court, SEBI
+
+NHRC, Karnataka High Court, SEBI, Department of Justice
 
 **Problem statement**
 
