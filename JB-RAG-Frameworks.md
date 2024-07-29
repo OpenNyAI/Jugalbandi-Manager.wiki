@@ -19,6 +19,7 @@ The dataset stores the corresponding context from which the questions were gener
 * Context Precision: The precision of the retrieved chunks in providing the correct answer.
 
 **Results**: The metrics are analysed to determine the effectiveness of the RAG pipeline. For example, in one experiment which used a legal information [knowledge base](https://drive.google.com/drive/folders/1SCzriHRB0tUc-NR9o9DjU-Ze3SZ9jb_h), with 998 questions, Jugalbandi achieved 85.45% context precision and 92.74% context recall. These results indicate a high level of accuracy in retrieving and generating answers based on the provided knowledge base.
+
 ![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/Playbook-Assets/Ragas%20Eval%20Results.png)
 
 
