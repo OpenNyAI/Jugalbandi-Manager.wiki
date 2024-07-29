@@ -1,7 +1,7 @@
 **Community members involved**
 NHRC, Karnataka High Court, SEBI
 
-**Problem statement **
+**Problem statement**
 The language of the law has often been inaccessible to the average citizen, regardless of the domain the law caters to. Interpreting the nuances of legal language and its linkages to related policies and other laws, has been the cornerstone of legal advice, which is almost never free. This complexity can reduce the law’s ability to protect its intended beneficiaries, hinder the ability of the agents of the state to enforce it and deter its effectiveness in curbing malpractices. 
 
 
