@@ -73,9 +73,11 @@ Team:
 * Functional personnel to develop scripts, manage knowledge bases, oversee testing, and maintain communication with the developer.
 
 
-**Timeline**: 
+**Timeline**:
 
-2 weeks, including: ![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/Playbook-Assets/Timeline%20of%20Building%20the%20JB%20%20x%20PULSE%20Bot.png)
+2 weeks, including: 
+
+![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/Playbook-Assets/Timeline%20of%20Building%20the%20JB%20%20x%20PULSE%20Bot.png)
 
 
 **Status**
