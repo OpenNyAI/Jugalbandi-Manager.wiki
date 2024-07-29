@@ -3,23 +3,23 @@ Jugalbandi is a versatile tool that can be applied to a wide array of scenarios 
 
 **Primary Questions** - If your use case fits into any of these questions, its highly applicable for the adoption of the Jugalbandi stack
 
-1. Provision of quick and verified information
+1. **Provision of quick and verified information:**
 Do your users usually need to search through large amounts of information? Is providing immediate, contextualized, and verified information a critical aspect of your service to the end user? 
 
-2. Multichannel Communication
+2. **Multichannel Communication:**
 Do you require a system that can also support multiple communication channels (e.g., WhatsApp, Telegram, web apps, IVRS)? 
 
-3. Multilingual Support
+3. **Multilingual Support:**
 Is your organization looking to provide services or information in multiple languages?  
 
-4. Action Support
+4. **Action Support:**
 Do you need to allow the users to take actions going beyond just provision of information, such as booking appointments, signing up for services, or initiating legal proceedings through a conversational interface? 
 
 
 **Secondary Questions** - These are important considerations if the primary questions indicate that Jugalbandi is highly applicable. They help to further refine the understanding of how well the Jugalbandi stack can be implemented and tailored to specific needs, but the answers might not be immediately known or might require further assessment.
 
-* **AI Infrastructure**
+* **AI Infrastructure:**
 Can your current IT setup handle AI operations, including data processing and storage? Do you have access to cloud computing platforms like AWS, Google Cloud, or Azure?
 
-* **Data Privacy Compliance**
+* **Data Privacy Compliance:**
 Is the application of Jugalbandi in congruence with the data and privacy policies/regulations applicable to the organization? 
