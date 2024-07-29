@@ -50,7 +50,8 @@ Action Execution:
 * If the user needs a lawyer, the bot assists in discovering available legal service providers and scheduling appointments.
 
 
-**What’s happening in the backend? **
+
+**What’s happening in the backend?**
 
 Understanding User Request/Concern
 Jugalbandi parses user inputs regarding cheque bounce disputes. By employing cost-effective LLMs such as GPT- 4o mini or 3.5, it identifies the user's specific needs, whether it is seeking information, drafting a legal notice, or consulting legal services. The prompt that allows Jugalbandi to understand the context of user’s messages for this use case can be found in the appendix.  
