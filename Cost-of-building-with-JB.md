@@ -28,4 +28,4 @@ While the exact cost will vary based on the chosen service provider, at an estim
 
 All data collected from the JB Cost Calculator: [Jugalbandi Cost Calculator](https://docs.google.com/spreadsheets/d/1OtbTMAultduVFEtuJmsRaYw_Hxm5SBsDQlxMM7_QyKE/edit?usp=sharing)
 
-![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/JB%20Indicative%20Costs.png)
+![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/Playbook-Assets/JB%20Indicative%20Costs.png)
