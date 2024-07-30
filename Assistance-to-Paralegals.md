@@ -20,10 +20,15 @@ Outlawed’s Jugalbandi based service facilitates with the training of the paral
 Broadly, the actions of a paralegal when facilitating their clients through this conversational service would be as follows: 
 
 Data Collection: Paralegals use the bot to collect client details, including name, contact number, gender, age, and a description of the legal issue.
+
 Follow-Up Questions: The bot asks follow-up questions if necessary, ensuring all relevant information is collected.
+
 Document Upload: Paralegals can upload documents, such as FIRs or RTI filings, directly through the bot.
+
 Client Database: Once client details are logged, they are stored permanently in the database, allowing for easy follow-up and tracking of repeat clients.
+
 Periodic Follow-ups: After a specified period, the action items for the paralegals are highlighted for them to go back to their clients and reassess the need for any intervention.
+
 ![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/Playbook-Assets/OL%20Bot-2024-06-12.png)
 
 
