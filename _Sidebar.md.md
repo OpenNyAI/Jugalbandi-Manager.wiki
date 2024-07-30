@@ -3,7 +3,7 @@
 * [Overview of Jugalbandi](Overview-of-Jugalbandi)
 * [Importance and Relevance](Importance-and-Relevance)
 * [Key Principles](Key-Principles)
-* [Demystifying Jugalbandi: What Jugalbandi isn’t?](Demystifying-Jugalbandi-What-Jugalbandi-isn’t)
+* [Demystifying Jugalbandi: What Jugalbandi isn’t?](Demystifying-Jugalbandi:-What-Jugalbandi-isn’t)
 * [Objectives of this Wiki](Objectives-of-this-Wiki)
 * Jugalbandi Playground
   * [Origin and Development](Origin-and-Development)
