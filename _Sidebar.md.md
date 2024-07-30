@@ -23,7 +23,7 @@
   * [Grievance Redressal At Scale](Grievance-Redressal-At-Scale)
   * [Access to Housing for marginalised populations](Access-to-Housing-for-marginalised-populations)
   * [Environmental Justice / Climate Action](Environmental-Justice-Climate-Action)
-  * [Outlawed](Outlawed)
+  * [Outlawed](Assistance-to-Paralegals)
   * [Interoperable Legal Services through PULSE](JB-PULSE)
 * [Is JB Applicable to your use case?](Is-JB-Applicable-to-your-use-case)
   * [Example Use Cases](Example-Use-Cases)
