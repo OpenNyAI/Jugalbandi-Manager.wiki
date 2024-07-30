@@ -1,3 +1,5 @@
+_What Jugalbandi Isn't_
+
 As Jugalbandi continues to evolve and expand its reach, we think it’s helpful to clarify common misconceptions to understand its true potential and capabilities better. Here are some key clarifications:
 
 **Jugalbandi does not require training an AI model**
