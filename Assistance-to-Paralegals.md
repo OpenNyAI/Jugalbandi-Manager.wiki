@@ -26,7 +26,7 @@ Periodic Follow-ups: After a specified period, the action items for the paralega
 ![](https://github.com/tkkr6895/Jugalbandi-Manager/blob/main/docs/assets/Playbook-Assets/OL%20Bot-2024-06-12.png)
 
 
-**What’s happening in the backend? **
+**What’s happening in the backend?**
 * Understanding Grievances: The bot analyzes user-provided details (including documents) to understand the issue.
 * Finding Relevant Categories: It searches through a dataset with descriptions of different legal categories to find matches.
 * User Confirmation: The system may ask the user to confirm the selected category or provide feedback to ensure accuracy.
