@@ -16,7 +16,7 @@ To address these challenges, a conversational service was developed to streamlin
 
 **User Journey**
 
-Outlawed’s Jugalbandi based service facilitates with the training of the paralegals, helps them log their one-time services for clients in need of legal aid, as well has provides a more comprehensive monitoring technique to follow up on legal matters that may require multiple consultations over a prolonged period. 
+Outlawed’s Jugalbandi based service facilitates with the training of the paralegals, helps them log their one-time services for clients in need of legal aid, and provides a more comprehensive monitoring technique to follow up on legal matters that may require multiple consultations over a prolonged period. 
 Broadly, the actions of a paralegal when facilitating their clients through this conversational service would be as follows: 
 
 Data Collection: Paralegals use the bot to collect client details, including name, contact number, gender, age, and a description of the legal issue.
