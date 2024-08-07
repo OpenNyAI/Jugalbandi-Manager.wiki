@@ -8,7 +8,7 @@
   * [Importance and Relevance of Jugalbandi](Importance-and-Relevance)
 * [Key Principles powering Jugalbandi](Key-Principles)
 * [Demystifying Jugalbandi: What Jugalbandi isn’t?](Demystifying-Jugalbandi)
-* [Breaking down Jugalbandi’s Anatomy](Anatomy)
+* [Breaking down Jugalbandi’s Anatomy]
   * [Jugalbandi Manager: Your companion for building and managing AI services](Jugalbandi-Manager)
   * [Jugalbandi’s Key Services](Key-Services)
   * [Key Features for Enhancing Security and Privacy](Security-and-Privacy)
