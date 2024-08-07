@@ -12,7 +12,7 @@
   * [Jugalbandi Manager: Your companion for building and managing AI services](Jugalbandi-Manager)
   * [Jugalbandi’s Key Services](Key-Services)
   * [Key Features for Enhancing Security and Privacy](Security-and-Privacy)
-* [Building with Jugalbandi](Building-with-Jugalbandi)
+* Building with Jugalbandi
   * [Getting Started](Getting-Started)
   * [Local Development / Writing your own bot](Local-Development)
   * [Dependencies](Dependencies)
