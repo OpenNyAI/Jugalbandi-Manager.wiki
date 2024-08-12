@@ -33,7 +33,7 @@ Periodic Follow-ups: After a specified period, the action items for the paralega
 
 
 **What’s happening in the backend?**
-* Understanding Grievances: The bot analyzes user-provided details (including documents) to understand the issue.
+* Understanding Grievances: The bot analyzes user-provided details to understand the issue.
 * Finding Relevant Categories: It searches through a dataset with descriptions of different legal categories to find matches.
 * User Confirmation: The system may ask the user to confirm the selected category or provide feedback to ensure accuracy.
 * Automating Form Completion: Once confirmed, the bot fills out necessary fields for submission to Outlawed’s coda dashboard. 
